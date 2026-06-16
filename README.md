@@ -1,9 +1,9 @@
 <h1 align="center">안녕하세요, 신석휘입니다 👋</h1>
-<h3 align="center">게임 + 웹 풀스택 개발자 · Game & Web Full-stack Developer</h3>
+<h3 align="center">백엔드 · 프론트엔드 개발자 & 인터랙티브 콘텐츠 제작자</h3>
 
 <p align="center">
-  웹(React · Next.js)과 Unity를 넘나들며 <b>교육용 인터랙티브 콘텐츠와 게임</b>을 만듭니다.<br/>
-  기획부터 구현·배포까지 혼자서 끝까지 완성하는 것을 좋아합니다.
+  웹(React · Next.js)과 Unity를 넘나드는 풀스택 개발자이자, 직접 만든 도구로 <b>교육용 인터랙티브 콘텐츠와 게임</b>을 만드는 콘텐츠 제작자입니다.<br/>
+  기획부터 백엔드·프론트엔드 구현, 배포까지 혼자서 끝까지 완성합니다.
 </p>
 
 ---
@@ -41,7 +41,8 @@
 | 🐟 [AI 해양 탐사](https://github.com/suckhee0227/sea-illustration-ai) | 직접 구현한 KNN 분류기로 물고기를 학습시키는 교육 게임 | TypeScript · KNN |
 | 🏀 [지붕 뚫고 하이킥!](https://github.com/suckhee0227/roof-highkick) | 수학 연산 + 블록 쌓기 2팀 대전 교육 게임 | Three.js · GSAP · Tone.js |
 | 🙏 [복자 피정 신청 사이트](https://github.com/suckhee0227/bokja-retreat) | 신청·관리자 대시보드를 갖춘 풀스택 웹 서비스 | Next.js 16 · Neon Postgres |
-| ⌨️ [TypingEdu](https://github.com/suckhee0227/typingedu-projects) | 타이핑·교육 콘텐츠 앱 모음 (모노레포) | React · Vite · Three.js |
+| 🧊 [3D 탭탭](https://github.com/suckhee0227/3d-taptap) | 화살표 방향으로 블록을 빼내는 3D 퍼즐 게임 | Three.js · WebGL |
+| 🌍 [국기 그려서 세계일주](https://github.com/suckhee0227/draw-flags-world-tour) | 국기를 그리며 배우는 세계 지리 교육 게임 | TypeScript · Canvas2D |
 | 🧩 [패턴팡팡](https://github.com/suckhee0227/pattern-pang-pang) | 숨은 패턴을 찾아 터트리는 이모지 퍼즐 게임 | TypeScript · Web Audio |
 | 🧸 [끼리모아](https://github.com/suckhee0227/ebs-kkiri-moa) | EBS 교육 교구 제작 도구 | TypeScript · Canvas2D |
 
